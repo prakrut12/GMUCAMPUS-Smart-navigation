@@ -1,1 +1,1 @@
-# GMUCAMPUS-Smart-navigation
+# 7th_sem
